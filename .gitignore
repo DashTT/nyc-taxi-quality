@@ -1,0 +1,11 @@
+.venv/
+.deps/
+__pycache__/
+*.py[cod]
+data/
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.part
+*.csv
+reports/

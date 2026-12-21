@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 532" width="1120" height="532" role="img" aria-labelledby="title desc">
+  <title id="title">One trip can trigger several alerts</title>
+  <desc id="desc">January 2023, New York City Yellow Taxi. Of 3,066,766 records, 68,145 were excluded. Counting 75,876 rule alerts as separate records would overstate the rejection rate by 11.34 percent.</desc>
+  <defs>
+    <pattern id="stripe" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(36)">
+      <rect width="10" height="10" fill="#ffbf2a"/>
+      <path d="M0 0V10" stroke="#885c00" stroke-width="2.1"/>
+    </pattern>
+  </defs>
+  <rect width="1120" height="532" fill="#fff" rx="12"/>
+  <rect x=".5" y=".5" width="1119" height="531" rx="12" fill="none" stroke="#d3dbe2"/>
+  <g fill="#132c41" font-family="Arial, Helvetica, sans-serif">
+    <g font-weight="700" font-size="16" letter-spacing="2">
+      <path fill="#f9b917" d="M42 33h16v16H42zM58 49h16v16H58z"/>
+      <path fill="#18354a" d="M58 33h16v16H58zM42 49h16v16H42z"/>
+      <text x="90" y="55">NYC YELLOW TAXI</text>
+      <text x="1076" y="55" text-anchor="end">JAN 2023</text>
+    </g>
+    <text x="42" y="118" font-size="39" font-weight="700" letter-spacing="-1">One trip can trigger several alerts</text>
+    <text x="43" y="156" font-size="21" fill="#465d70">Both calculations use the same 3,066,766 source records.</text>
+    <g font-size="21" font-weight="700">
+      <text x="43" y="229">Rejected records</text>
+      <text x="43" y="302">Rule alerts</text>
+    </g>
+    <g fill="#145c75">
+      <rect x="280" y="195" width="525.39" height="51" rx="3"/>
+      <rect x="280" y="268" width="525.39" height="51" rx="3"/>
+    </g>
+    <rect x="805.39" y="268" width="59.61" height="51" fill="url(#stripe)"/>
+    <g font-size="24" fill="#fff" font-weight="700">
+      <text x="298" y="229">68,145</text>
+      <text x="298" y="302">75,876</text>
+    </g>
+    <g text-anchor="end">
+      <text x="1075" y="222" font-size="32" font-weight="700">2.22%</text>
+      <text x="1075" y="245" font-size="17" fill="#41596c">rejection rate</text>
+      <text x="1075" y="295" font-size="32" font-weight="700">2.47</text>
+      <text x="1075" y="318" font-size="17" fill="#41596c">alerts per 100 rows</text>
+    </g>
+    <path d="M805.39 257V189" stroke="#145c75" stroke-dasharray="4 5"/>
+    <path d="M837 319v30h-19" fill="none" stroke="#946000" stroke-width="2"/>
+    <text x="809" y="356" font-size="19" font-weight="700" text-anchor="end" fill="#885400">7,731 additional alerts</text>
+    <path stroke="#d3dbe2" d="M43 386H1077"/>
+    <text x="43" y="427" font-size="24" font-weight="700">Counting alerts as trips would overstate rejections by 11.34%.</text>
+    <text x="43" y="464" font-size="20" fill="#40586b">6,863 records triggered two rules each. Another 434 triggered three each.</text>
+    <text x="43" y="502" font-size="16" fill="#53697a">Source: NYC TLC Yellow Taxi trip records  /  Exclusions follow this project’s validation rules.</text>
+  </g>
+</svg>
